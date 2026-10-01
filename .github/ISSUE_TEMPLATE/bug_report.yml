@@ -1,6 +1,7 @@
 name: Bug report
 description: Report a reproducible product problem using a non-private example.
 title: "[Bug]: "
+labels: [bug, needs-triage]
 body:
   - type: markdown
     attributes:

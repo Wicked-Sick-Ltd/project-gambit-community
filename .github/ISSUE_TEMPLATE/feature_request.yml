@@ -1,6 +1,7 @@
 name: Feature request
 description: Describe a player problem and the outcome you would like.
 title: "[Idea]: "
+labels: [enhancement, needs-triage]
 body:
   - type: markdown
     attributes:

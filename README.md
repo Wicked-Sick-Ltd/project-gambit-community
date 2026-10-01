@@ -14,7 +14,7 @@ A public home for player guides, bug reports, ideas and release updates for Gamb
 
 ## Conversations
 
-The intended Discussions categories are **Announcements** for confirmed community updates, **Questions** for general product help, and **Ideas** for proposals. Use Issues for a reproducible bug or a specific request. Categories will appear when Discussions is configured; until then, the issue forms are the public feedback route.
+Use [Discussions](https://github.com/Wicked-Sick-Ltd/project-gambit-community/discussions): **Announcements** for confirmed community updates, **Q&A** for general product help, and **Ideas** for proposals. Use Issues for a reproducible bug or a specific request.
 
 Read [how to contribute](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md) before posting. Public availability of this hub does not make the Gambit application open source or grant rights to its code.
 
