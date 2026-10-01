@@ -1,0 +1,46 @@
+name: Bug report
+description: Report a reproducible product problem using a non-private example.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue will be public. Do not include personal details, private game links, invitations, tokens or unredacted screenshots. Use the private feedback or security links for sensitive reports."
+  - type: input
+    id: activity
+    attributes:
+      label: Page or activity
+      placeholder: "For example: opening practice"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use a made-up example or a public test position you have the right to share.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Include whether this happens every time. Do not paste logs or private exports.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      placeholder: "For example: Firefox on a laptop"
+  - type: checkboxes
+    id: public_content
+    attributes:
+      label: Public report check
+      options:
+        - label: I checked that this report contains no private or personal information.
+          required: true

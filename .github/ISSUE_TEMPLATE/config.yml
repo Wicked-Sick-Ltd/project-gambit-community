@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private member feedback
+    url: https://gambit.wickedsick.com/feedback
+    about: Sign in to report account-specific issues without posting them publicly.
+  - name: Open your Gambit dashboard
+    url: https://gambit.wickedsick.com/dashboard
+    about: Existing members can access their private analysis in the invite-only app.
+  - name: Report a security vulnerability privately
+    url: https://github.com/Wicked-Sick-Ltd/project-gambit-community/security/advisories/new
+    about: Do not disclose vulnerabilities or sensitive data in a public issue.

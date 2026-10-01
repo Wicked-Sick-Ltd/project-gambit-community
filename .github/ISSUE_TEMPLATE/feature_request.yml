@@ -1,0 +1,31 @@
+name: Feature request
+description: Describe a player problem and the outcome you would like.
+title: "[Idea]: "
+body:
+  - type: markdown
+    attributes:
+      value: "This request will be public. Read the roadmap and search existing requests first. Do not include private account or game details. A request is not a delivery commitment."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a useful result look like?
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: What do you do today?
+      description: Optional context about an existing workaround.
+  - type: checkboxes
+    id: public_content
+    attributes:
+      label: Public request check
+      options:
+        - label: I checked that this request contains no private or personal information.
+          required: true
