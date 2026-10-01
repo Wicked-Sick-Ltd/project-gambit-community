@@ -20,6 +20,7 @@ These describe established product capabilities, not a guarantee that every game
 - Checks to prevent old generated questions from being used after their source analysis changes.
 - Lichess connections and resumable imports: prepared, with new connections disabled by default until rollout.
 - A broader tactics collection: prepared, with a separate availability step still required.
+- Member-only feedback intake, a personal list of submitted reports, and an administrator workflow for preparing redacted public summaries: being prepared, not available yet.
 
 These items are not announced as released here.
 
@@ -30,7 +31,6 @@ These items are not announced as released here.
 
 ## Considering
 
-- A web-based community leaderboard, subject to useful privacy and participation choices.
 - More ways to explain recurring mistakes and choose what to practise next.
 
 Suggest a concrete problem and the outcome you want. A discussion or feature request is not a commitment to build it.

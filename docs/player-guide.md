@@ -25,4 +25,4 @@ Position Studio can load a FEN or help interpret a board screenshot. Check every
 
 ## Give useful feedback
 
-For a public report, describe the page, action, expected result and actual result. Use a made-up example where possible. Keep private game links, account details and unredacted screenshots in [member feedback](https://gambit.wickedsick.com/feedback). See [contributing](../CONTRIBUTING.md) for the reporting checklist.
+For a public report, describe the page, action, expected result and actual result. Use a made-up example where possible. Send necessary account-specific context through the text-only [member feedback form](https://gambit.wickedsick.com/feedback). If it is unavailable, contact an administrator through an existing private channel. If an image is needed, ask a maintainer for an approved private attachment route and remove unnecessary personal details first. Do not send unredacted screenshots. See [contributing](../CONTRIBUTING.md) for the reporting checklist.

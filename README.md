@@ -9,7 +9,7 @@ A public home for player guides, bug reports, ideas and release updates for Gamb
 - [Analysis and practice FAQ](docs/analysis-and-practice.md) — what the numbers and exercises mean.
 - [Roadmap](ROADMAP.md) — available capabilities and work still being considered or prepared.
 - [Report a bug](https://github.com/Wicked-Sick-Ltd/project-gambit-community/issues/new?template=bug_report.yml) or [suggest an improvement](https://github.com/Wicked-Sick-Ltd/project-gambit-community/issues/new?template=feature_request.yml).
-- [Private in-app feedback](https://gambit.wickedsick.com/feedback) — account-specific reports from members. Do not use a public issue for private game records, screenshots or personal details.
+- [Private in-app feedback](https://gambit.wickedsick.com/feedback) — account-specific text reports from members. The form may be unavailable until activated; if so, contact an administrator through an existing private channel. Do not use a public issue for private game records, screenshots or personal details.
 - [Security reporting](SECURITY.md) — report vulnerabilities privately.
 
 ## Conversations
